@@ -1,0 +1,7 @@
+# File yang diunggah pengguna tidak boleh masuk repository
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+node_modules/
+cypress/videos/
+cypress/screenshots/

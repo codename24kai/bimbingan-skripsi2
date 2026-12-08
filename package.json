@@ -1,0 +1,16 @@
+{
+  "name": "bimbingan-skripsi-master",
+  "version": "1.0.0",
+  "description": "Aplikasi web untuk mengelola proses bimbingan skripsi dari awal sampai akhir: pengajuan judul, penetapan dosen pembimbing dan SK, jadwal bimbingan, unggah dokumen dan revisi, sampai seminar dan sidang. Dibuat dengan **PHP native** dan **MySQL/MariaDB**, tanpa framework dan tanpa Composer/npm, sehingga cukup dijalankan di XAMPP.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}
